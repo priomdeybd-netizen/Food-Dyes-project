@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "UV-Vis food dye calibration simulator and benchmark (pre-processing versus model class under beverage-matrix shift)"
+type: software
+authors:
+  - family-names: Dey
+    given-names: Priom
+    orcid: "https://orcid.org/0009-0007-5722-8240"
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+    email: 2023131044@student.sust.edu
+  - family-names: Talukder
+    given-names: Avro
+    orcid: "https://orcid.org/0009-0007-6996-7673"
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+  - family-names: Roy
+    given-names: Yuvraj
+    affiliation: "Department of Chemistry, Shahjalal University of Science and Technology, Sylhet, Bangladesh"
+license: MIT
+version: 1.0.0
+# After uploading to GitHub, add:  repository-code: "https://github.com/<user>/uvvis-food-dyes-simulation"
+# After Zenodo archiving, add:     doi: "10.5281/zenodo.<number>"

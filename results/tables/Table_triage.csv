@@ -1,0 +1,4 @@
+Scenario,samples_to_HPLC_pct,NRMSEP_pct,relative_cost_vs_all_HPLC_%
+"UV-Vis only, no gate",0.0,12.860539809262923,10.0
+Gate: OOD flagged -> HPLC,71.33333333333334,2.04140889375996,81.33333333333333
+Gate + limit-proximity -> HPLC,74.0,1.9675023260203268,84.0

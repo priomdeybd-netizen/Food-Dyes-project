@@ -1,0 +1,29 @@
+{
+  "data_label": "SIMULATED DATA",
+  "sim_study": true,
+  "date": "2026-11-25 11:31",
+  "seed": 42,
+  "quick": false,
+  "real_data": false,
+  "dyes": [
+    "Tartrazine (E102)",
+    "Sunset Yellow FCF (E110)",
+    "Allura Red AC (E129)",
+    "Ponceau 4R (E124)",
+    "Brilliant Blue FCF (E133)"
+  ],
+  "wl_range": [
+    350.0,
+    700.0
+  ],
+  "n_train": 600,
+  "n_internal": 160,
+  "n_beverage": 300,
+  "final_model": "PLS",
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.4.6",
+    "sklearn": "1.6.1",
+    "torch": "2.14.1+cpu"
+  }
+}

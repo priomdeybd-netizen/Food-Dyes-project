@@ -1,0 +1,10 @@
+# Google Colab already provides these. The recorded run (results/run_config.json) used:
+# python 3.13, numpy 2.4.6, scikit-learn 1.6.1, torch 2.14.1 (CPU)
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+openpyxl
+# optional (1D-CNN); without it the notebook skips the CNN
+torch
